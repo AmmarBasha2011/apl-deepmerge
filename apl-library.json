@@ -1,0 +1,20 @@
+{
+  "name": "deepmerge",
+  "package": "deepmerge",
+  "version": "1.0.0",
+  "title": "مكتبة deepmerge — مكتبة deepmerge للغة APL للغة APL",
+  "description": "مكتبة deepmerge للغة APL. كلمات عربية للغة APL تلف حزمة deepmerge.",
+  "entry": "deepmerge_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "deepmerge"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "deepmerge"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-deepmerge"
+}
